@@ -606,5 +606,29 @@
   ],
   "src": "api",
   "t": "2026-12-06T14:54:54Z"
+ },
+ "Athletic Bilbao|Real Madrid": {
+  "r": [
+   1,
+   1
+  ],
+  "src": "api",
+  "t": "2026-12-06T22:10:44Z"
+ },
+ "Getafe|Valencia": {
+  "r": [
+   0,
+   3
+  ],
+  "src": "api",
+  "t": "2026-12-06T22:10:44Z"
+ },
+ "Atletico Madrid|Real Betis": {
+  "r": [
+   5,
+   6
+  ],
+  "src": "api",
+  "t": "2026-12-06T22:10:44Z"
  }
 }
